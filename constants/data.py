@@ -1,0 +1,14 @@
+COLS = [
+    "IPV4_SRC_ADDR",
+    "IPV4_DST_ADDR",
+    "L4_SRC_PORT",
+    "L4_DST_PORT",
+    "PROTOCOL",
+    "FLOW_START_MILLISECONDS",
+    "FLOW_END_MILLISECONDS",
+    "FLOW_DURATION_MILLISECONDS",
+    "IN_BYTES",
+    "OUT_BYTES",
+    "Label",
+    "Attack",
+]
